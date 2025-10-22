@@ -19,28 +19,28 @@ const Contact = () => {
     e.preventDefault()
     // Handle form submission here
     console.log('Form submitted:', formData)
-    alert('Thank you for your message! We\'ll get back to you soon.')
+    alert('Спасибо за ваше сообщение! Мы скоро свяжемся с вами.')
     setFormData({ name: '', email: '', message: '' })
   }
 
   const contactInfo = [
     {
       icon: "📧",
-      title: "Email Us",
+      title: "Напишите Нам",
       info: "hello@healthylife.com",
-      description: "Send us an email anytime"
+      description: "Отправьте нам письмо в любое время"
     },
     {
       icon: "📱",
-      title: "Call Us",
+      title: "Позвоните Нам",
       info: "+1 (555) 123-4567",
-      description: "Mon-Fri from 9am to 6pm"
+      description: "Пн-Пт с 9:00 до 18:00"
     },
     {
       icon: "📍",
-      title: "Visit Us",
-      info: "123 Wellness St, Health City",
-      description: "Come say hello in person"
+      title: "Посетите Нас",
+      info: "ул. Благополучия 123, г. Здоровье",
+      description: "Приходите поздороваться лично"
     }
   ]
 
@@ -62,11 +62,11 @@ const Contact = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
-            Get In Touch
+            Свяжитесь с Нами
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Have questions about your health journey? We're here to help! 
-            Reach out to us and let's start your transformation together.
+            Есть вопросы о вашем пути к здоровью? Мы здесь, чтобы помочь! 
+            Свяжитесь с нами, и давайте начнем вашу трансформацию вместе.
           </p>
         </motion.div>
 
@@ -79,12 +79,12 @@ const Contact = () => {
             viewport={{ once: true }}
             className="card p-8"
           >
-            <h3 className="text-2xl font-bold text-gray-800 mb-6">Send us a Message</h3>
+            <h3 className="text-2xl font-bold text-gray-800 mb-6">Отправьте нам Сообщение</h3>
             
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
-                  Full Name
+                  Полное Имя
                 </label>
                 <input
                   type="text"
@@ -94,13 +94,13 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-green focus:border-transparent transition-all duration-300"
-                  placeholder="Your full name"
+                  placeholder="Ваше полное имя"
                 />
               </div>
 
               <div>
                 <label htmlFor="email" className="block text-sm font-medium text-gray-700 mb-2">
-                  Email Address
+                  Адрес Электронной Почты
                 </label>
                 <input
                   type="email"
@@ -110,13 +110,13 @@ const Contact = () => {
                   onChange={handleChange}
                   required
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-green focus:border-transparent transition-all duration-300"
-                  placeholder="your.email@example.com"
+                  placeholder="ваша.почта@example.com"
                 />
               </div>
 
               <div>
                 <label htmlFor="message" className="block text-sm font-medium text-gray-700 mb-2">
-                  Message
+                  Сообщение
                 </label>
                 <textarea
                   id="message"
@@ -126,7 +126,7 @@ const Contact = () => {
                   required
                   rows={5}
                   className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-green focus:border-transparent transition-all duration-300 resize-none"
-                  placeholder="Tell us about your health goals and how we can help..."
+                  placeholder="Расскажите нам о своих целях в области здоровья и как мы можем помочь..."
                 />
               </div>
 
@@ -136,7 +136,7 @@ const Contact = () => {
                 whileTap={{ scale: 0.98 }}
                 className="btn-primary w-full"
               >
-                Send Message
+                Отправить Сообщение
               </motion.button>
             </form>
           </motion.div>
@@ -179,7 +179,7 @@ const Contact = () => {
               viewport={{ once: true }}
               className="bg-white rounded-xl p-6 shadow-lg"
             >
-              <h4 className="text-lg font-semibold text-gray-800 mb-4">Follow Us</h4>
+              <h4 className="text-lg font-semibold text-gray-800 mb-4">Подписывайтесь на Нас</h4>
               <div className="flex space-x-4">
                 {socialLinks.map((social) => (
                   <motion.a
@@ -203,14 +203,14 @@ const Contact = () => {
               viewport={{ once: true }}
               className="bg-gradient-to-r from-health-green to-health-blue rounded-xl p-6 text-white"
             >
-              <h4 className="text-lg font-semibold mb-2">Stay Updated</h4>
+              <h4 className="text-lg font-semibold mb-2">Будьте в Курсе</h4>
               <p className="text-sm opacity-90 mb-4">
-                Get the latest health tips and wellness advice delivered to your inbox.
+                Получайте последние советы по здоровью и благополучию прямо в свой почтовый ящик.
               </p>
               <div className="flex space-x-2">
                 <input
                   type="email"
-                  placeholder="Enter your email"
+                  placeholder="Введите ваш email"
                   className="flex-1 px-4 py-2 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-white/50"
                 />
                 <motion.button
@@ -218,7 +218,7 @@ const Contact = () => {
                   whileTap={{ scale: 0.95 }}
                   className="bg-white text-health-green px-4 py-2 rounded-lg font-semibold hover:bg-gray-100 transition-colors duration-300"
                 >
-                  Subscribe
+                  Подписаться
                 </motion.button>
               </div>
             </motion.div>

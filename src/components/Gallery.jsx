@@ -96,11 +96,11 @@ const Gallery = () => {
           className="text-center mb-16"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
-            Inspiring Gallery
+            Вдохновляющая Галерея
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-            Get inspired by beautiful images of healthy living, nutritious food, 
-            invigorating workouts, and the natural world that surrounds us.
+            Вдохновляйтесь красивыми изображениями здорового образа жизни, питательной еды, 
+            бодрящих тренировок и окружающего нас мира природы.
           </p>
         </motion.div>
 
@@ -180,17 +180,17 @@ const Gallery = () => {
         >
           <div className="bg-gradient-to-r from-health-green to-health-blue rounded-2xl p-12 text-white">
             <h3 className="text-3xl font-bold mb-4">
-              Share Your Healthy Journey
+              Поделитесь Своим Путем к Здоровью
             </h3>
             <p className="text-xl mb-8 opacity-90">
-              Join our community and inspire others with your healthy lifestyle photos!
+              Присоединяйтесь к нашему сообществу и вдохновляйте других фотографиями вашего здорового образа жизни!
             </p>
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="bg-white text-health-green hover:bg-gray-100 font-semibold py-3 px-8 rounded-lg transition-all duration-300 shadow-lg hover:shadow-xl"
             >
-              Share Your Story
+              Поделиться Своей Историей
             </motion.button>
           </div>
         </motion.div>
