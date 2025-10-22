@@ -5,29 +5,29 @@ const Footer = () => {
   const currentYear = new Date().getFullYear()
 
   const footerLinks = {
-    'Company': [
-      { name: 'About Us', href: '#about' },
-      { name: 'Our Team', href: '#' },
-      { name: 'Careers', href: '#' },
-      { name: 'Press', href: '#' }
+    'Компания': [
+      { name: 'О Нас', href: '#about' },
+      { name: 'Наша Команда', href: '#' },
+      { name: 'Карьера', href: '#' },
+      { name: 'Пресса', href: '#' }
     ],
-    'Resources': [
-      { name: 'Health Tips', href: '#tips' },
-      { name: 'Blog', href: '#' },
-      { name: 'FAQ', href: '#' },
-      { name: 'Help Center', href: '#' }
+    'Ресурсы': [
+      { name: 'Советы по Здоровью', href: '#tips' },
+      { name: 'Блог', href: '#' },
+      { name: 'Часто Задаваемые Вопросы', href: '#' },
+      { name: 'Центр Помощи', href: '#' }
     ],
-    'Community': [
-      { name: 'Gallery', href: '#gallery' },
-      { name: 'Success Stories', href: '#' },
-      { name: 'Forums', href: '#' },
-      { name: 'Events', href: '#' }
+    'Сообщество': [
+      { name: 'Галерея', href: '#gallery' },
+      { name: 'Истории Успеха', href: '#' },
+      { name: 'Форумы', href: '#' },
+      { name: 'События', href: '#' }
     ],
-    'Legal': [
-      { name: 'Privacy Policy', href: '#' },
-      { name: 'Terms of Service', href: '#' },
-      { name: 'Cookie Policy', href: '#' },
-      { name: 'Disclaimer', href: '#' }
+    'Правовая Информация': [
+      { name: 'Политика Конфиденциальности', href: '#' },
+      { name: 'Условия Использования', href: '#' },
+      { name: 'Политика Cookies', href: '#' },
+      { name: 'Отказ от Ответственности', href: '#' }
     ]
   }
 
@@ -57,12 +57,12 @@ const Footer = () => {
                 <div className="w-8 h-8 bg-health-green rounded-full flex items-center justify-center">
                   <span className="text-white font-bold text-lg">H</span>
                 </div>
-                <span className="text-xl font-bold">HealthyLife</span>
+                <span className="text-xl font-bold">ЗдоровьеЖизнь</span>
               </div>
               <p className="text-gray-400 mb-6 leading-relaxed">
-                Your trusted companion on the journey to a healthier, happier life. 
-                We provide expert guidance, practical tips, and a supportive community 
-                to help you achieve your wellness goals.
+                Ваш надежный спутник на пути к более здоровой и счастливой жизни. 
+                Мы предоставляем экспертные рекомендации, практические советы и поддерживающее сообщество, 
+                чтобы помочь вам достичь ваших целей в области благополучия.
               </p>
               <div className="flex space-x-4">
                 {socialLinks.map((social) => (
@@ -118,14 +118,14 @@ const Footer = () => {
           className="border-t border-gray-800 py-8 px-4 sm:px-6 lg:px-8"
         >
           <div className="max-w-4xl mx-auto text-center">
-            <h3 className="text-2xl font-bold mb-2">Stay Healthy, Stay Informed</h3>
+            <h3 className="text-2xl font-bold mb-2">Будьте Здоровы, Будьте Осведомлены</h3>
             <p className="text-gray-400 mb-6">
-              Subscribe to our newsletter for weekly health tips, nutrition advice, and wellness insights.
+              Подпишитесь на нашу рассылку, чтобы получать еженедельные советы по здоровью, рекомендации по питанию и информацию о благополучии.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
               <input
                 type="email"
-                placeholder="Enter your email address"
+                placeholder="Введите ваш адрес электронной почты"
                 className="flex-1 px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-health-green focus:border-transparent"
               />
               <motion.button
@@ -133,7 +133,7 @@ const Footer = () => {
                 whileTap={{ scale: 0.95 }}
                 className="btn-primary whitespace-nowrap"
               >
-                Subscribe
+                Подписаться
               </motion.button>
             </div>
           </div>
@@ -149,17 +149,17 @@ const Footer = () => {
         >
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400 text-sm">
-              © {currentYear} HealthyLife. All rights reserved.
+              © {currentYear} ЗдоровьеЖизнь. Все права защищены.
             </p>
             <div className="flex space-x-6 text-sm">
               <a href="#" className="text-gray-400 hover:text-white transition-colors duration-300">
-                Privacy Policy
+                Политика Конфиденциальности
               </a>
               <a href="#" className="text-gray-400 hover:text-white transition-colors duration-300">
-                Terms of Service
+                Условия Использования
               </a>
               <a href="#" className="text-gray-400 hover:text-white transition-colors duration-300">
-                Cookie Policy
+                Политика Cookies
               </a>
             </div>
           </div>

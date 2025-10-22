@@ -149,17 +149,17 @@ const Tips = () => {
         >
           <div className="bg-white rounded-2xl p-8 shadow-xl max-w-2xl mx-auto">
             <h3 className="text-2xl font-bold text-gray-800 mb-4">
-              Ready to Transform Your Life?
+              Готовы Изменить Свою Жизнь?
             </h3>
             <p className="text-gray-600 mb-6">
-              Join our community and get personalized tips delivered to your inbox daily.
+              Присоединяйтесь к нашему сообществу и получайте персонализированные советы в свой почтовый ящик ежедневно.
             </p>
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="btn-primary"
             >
-              Get Daily Tips
+              Получать Ежедневные Советы
             </motion.button>
           </div>
         </motion.div>
