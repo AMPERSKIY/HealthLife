@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Здоровый Образ Жизни - Ваш Путь к Благополучию</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'health-green': '#10B981',
+                        'health-light-green': '#34D399',
+                        'health-blue': '#3B82F6',
+                        'health-light-blue': '#60A5FA',
+                        'health-mint': '#6EE7B7',
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .btn-primary {
+            @apply bg-health-green hover:bg-health-light-green text-white font-semibold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl;
+        }
+        .btn-secondary {
+            @apply bg-white hover:bg-gray-50 text-health-green font-semibold py-3 px-6 rounded-lg border-2 border-health-green transition-all duration-300 transform hover:scale-105;
+        }
+        .card {
+            @apply bg-white rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 mb-6;
+        }
+        .section-padding {
+            @apply py-20 px-4 sm:px-6 lg:px-8;
+        }
+        .container-max {
+            @apply max-w-7xl mx-auto;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-emerald-50 via-teal-50 to-cyan-100">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-lg">
+        <div class="container-max">
+            <div class="flex items-center justify-between h-20 px-4">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-health-green rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">H</span>
+                    </div>
+                    <span class="text-xl font-bold text-gray-800">ЗдоровьеЖизнь</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-health-green font-medium transition-colors duration-300">Главная</a>
+                    <a href="#about" class="text-gray-700 hover:text-health-green font-medium transition-colors duration-300">О нас</a>
+                    <a href="#tips" class="text-gray-700 hover:text-health-green font-medium transition-colors duration-300">Советы</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-health-green font-medium transition-colors duration-300">Галерея</a>
+                    <a href="#contact" class="text-gray-700 hover:text-health-green font-medium transition-colors duration-300">Контакты</a>
+                    <button class="btn-primary">Начать</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+        <div class="absolute inset-0 bg-gradient-to-br from-emerald-200/30 via-teal-200/30 to-cyan-200/30"></div>
+        <div class="absolute top-20 left-10 w-20 h-20 bg-emerald-400/30 rounded-full blur-xl"></div>
+        <div class="absolute bottom-20 right-10 w-32 h-32 bg-teal-400/30 rounded-full blur-xl"></div>
+        <div class="absolute top-1/2 left-1/4 w-16 h-16 bg-cyan-400/30 rounded-full blur-lg"></div>
+        <div class="absolute top-1/3 right-1/4 w-24 h-24 bg-green-300/20 rounded-full blur-2xl"></div>
+        <div class="absolute bottom-1/3 left-1/3 w-28 h-28 bg-blue-300/20 rounded-full blur-2xl"></div>
+
+        <div class="container-max text-center relative z-10">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-5xl md:text-7xl font-bold text-gray-800 mb-6">
+                    Преобразуйте Свою
+                    <span class="block text-transparent bg-clip-text bg-gradient-to-r from-health-green to-health-blue">
+                        Жизнь Сегодня
+                    </span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed">
+                    Откройте для себя силу здорового образа жизни. Начните свой путь к благополучию с 
+                    экспертными советами, практическими рекомендациями и поддерживающим сообществом.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <button class="btn-primary text-lg px-8 py-4">Начать Путь</button>
+                    <button class="btn-secondary text-lg px-8 py-4">Узнать Больше</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">О Здоровом Образе Жизни</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Здоровый образ жизни - это больше, чем просто диета и упражнения. Это создание 
+                    устойчивых привычек, которые питают ваше тело, разум и душу для долгосрочного благополучия.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="card p-8 text-center group">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-gradient-to-r from-red-400 to-pink-500 flex items-center justify-center text-4xl shadow-lg">
+                        💪
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 group-hover:text-health-green transition-colors duration-300">
+                        Упражнения и Фитнес
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Развивайте силу, улучшайте сердечно-сосудистое здоровье и повышайте энергию с помощью наших комплексных фитнес-программ, разработанных для всех уровней подготовки.
+                    </p>
+                </div>
+
+                <div class="card p-8 text-center group">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-gradient-to-r from-green-400 to-emerald-500 flex items-center justify-center text-4xl shadow-lg">
+                        🥗
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 group-hover:text-health-green transition-colors duration-300">
+                        Питание и Диета
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Изучайте сбалансированное питание, планирование здоровых приемов пищи и устойчивые пищевые привычки, которые питают ваше тело и разум для оптимальной производительности.
+                    </p>
+                </div>
+
+                <div class="card p-8 text-center group">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-full bg-gradient-to-r from-blue-400 to-indigo-500 flex items-center justify-center text-4xl shadow-lg">
+                        🧘
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4 group-hover:text-health-green transition-colors duration-300">
+                        Психическое Благополучие
+                    </h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Развивайте осознанность, снижайте стресс и улучшайте психическое здоровье через медитацию, дыхательные упражнения и позитивные изменения в образе жизни.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mt-24 bg-gradient-to-r from-health-green to-health-blue rounded-2xl p-16 text-white text-center">
+                <h3 class="text-3xl font-bold mb-8">Присоединяйтесь к Тысячам Довольных Пользователей</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div>
+                        <div class="text-4xl font-bold mb-2">2,847</div>
+                        <div class="text-health-mint">Активных Пользователей</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold mb-2">156</div>
+                        <div class="text-health-mint">Экспертных Советов</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold mb-2">89%</div>
+                        <div class="text-health-mint">Успешных Результатов</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold mb-2">12</div>
+                        <div class="text-health-mint">Лет Опыта</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section id="tips" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-green-50 to-blue-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Ежедневные Советы по Здоровью</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Небольшие изменения могут иметь большое значение. Вот практические советы, которые помогут вам 
+                    выработать здоровые привычки на всю жизнь.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <div class="card p-6 group cursor-pointer">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl flex-shrink-0">🌅</div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-lg font-semibold text-gray-800 group-hover:text-health-green transition-colors duration-300">
+                                    Начните День Правильно
+                                </h3>
+                                <span class="text-xs bg-health-green/10 text-health-green px-2 py-1 rounded-full">
+                                    Утренняя Рутина
+                                </span>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Просыпайтесь в одно время каждый день, даже в выходные. Выпейте стакан воды, сделайте 5-минутную растяжку и позавтракайте в течение часа после пробуждения.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-6 group cursor-pointer">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl flex-shrink-0">💧</div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-lg font-semibold text-gray-800 group-hover:text-health-green transition-colors duration-300">
+                                    Пейте Достаточно Воды
+                                </h3>
+                                <span class="text-xs bg-health-green/10 text-health-green px-2 py-1 rounded-full">
+                                    Гидратация
+                                </span>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Пейте 30-35 мл воды на 1 кг веса тела. Начинайте день со стакана воды, пейте за 30 минут до еды и через час после. Добавьте лимон или огурец для вкуса.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-6 group cursor-pointer">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl flex-shrink-0">🥗</div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-lg font-semibold text-gray-800 group-hover:text-health-green transition-colors duration-300">
+                                    Ешьте Радугу Цветов
+                                </h3>
+                                <span class="text-xs bg-health-green/10 text-health-green px-2 py-1 rounded-full">
+                                    Питание
+                                </span>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Съедайте минимум 5 порций овощей и фруктов разных цветов ежедневно. Одна порция = 80г. Включайте зелень, ягоды, цитрусовые и корнеплоды.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-6 group cursor-pointer">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl flex-shrink-0">🚶</div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-lg font-semibold text-gray-800 group-hover:text-health-green transition-colors duration-300">
+                                    Больше Ходите
+                                </h3>
+                                <span class="text-xs bg-health-green/10 text-health-green px-2 py-1 rounded-full">
+                                    Упражнения
+                                </span>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Цель: 10,000 шагов в день. Используйте шагомер, поднимайтесь по лестнице, паркуйтесь в 5 минутах от работы. Каждые 2 часа делайте 5-минутную прогулку.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-6 group cursor-pointer">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl flex-shrink-0">😴</div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-lg font-semibold text-gray-800 group-hover:text-health-green transition-colors duration-300">
+                                    Качественный Сон
+                                </h3>
+                                <span class="text-xs bg-health-green/10 text-health-green px-2 py-1 rounded-full">
+                                    Сон
+                                </span>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Спите 7-9 часов в прохладной комнате (18-20°C). Ложитесь и вставайте в одно время. За 2 часа до сна избегайте кофеина, за 1 час - экранов. Читайте или медитируйте.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-6 group cursor-pointer">
+                    <div class="flex items-start space-x-4">
+                        <div class="text-4xl flex-shrink-0">🧘</div>
+                        <div class="flex-1">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="text-lg font-semibold text-gray-800 group-hover:text-health-green transition-colors duration-300">
+                                    Осознанное Дыхание
+                                </h3>
+                                <span class="text-xs bg-health-green/10 text-health-green px-2 py-1 rounded-full">
+                                    Психическое Здоровье
+                                </span>
+                            </div>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Техника 4-7-8: вдох на 4 счета, задержка на 7, выдох на 8. Делайте 3 цикла утром и вечером. Это снижает кортизол и улучшает сон.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Вдохновляющая Галерея</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Вдохновляйтесь красивыми изображениями здорового образа жизни, питательной еды, 
+                    бодрящих тренировок и природного мира, который нас окружает.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=1" 
+                             alt="Питательная смузи-чаша" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="w-full h-64 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center text-white text-6xl transition-transform duration-500 group-hover:scale-110" style="display: none;">
+                            🥗
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-lg font-semibold mb-1">Питательная Смузи-Чаша</h3>
+                            <p class="text-sm text-gray-200">Еда</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=2" 
+                             alt="Утренняя йога" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="w-full h-64 bg-gradient-to-br from-blue-400 to-purple-600 flex items-center justify-center text-white text-6xl transition-transform duration-500 group-hover:scale-110" style="display: none;">
+                            🧘
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-lg font-semibold mb-1">Утренняя Йога</h3>
+                            <p class="text-sm text-gray-200">Фитнес</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=3" 
+                             alt="Горный восход" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="w-full h-64 bg-gradient-to-br from-orange-400 to-pink-600 flex items-center justify-center text-white text-6xl transition-transform duration-500 group-hover:scale-110" style="display: none;">
+                            🌄
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-lg font-semibold mb-1">Горный Восход</h3>
+                            <p class="text-sm text-gray-200">Природа</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Дополнительные изображения -->
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=4" 
+                             alt="Свежий салат" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="w-full h-64 bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center text-white text-6xl transition-transform duration-500 group-hover:scale-110" style="display: none;">
+                            🥬
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-lg font-semibold mb-1">Свежий Салат</h3>
+                            <p class="text-sm text-gray-200">Еда</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=5" 
+                             alt="Медитация" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="w-full h-64 bg-gradient-to-br from-indigo-400 to-purple-600 flex items-center justify-center text-white text-6xl transition-transform duration-500 group-hover:scale-110" style="display: none;">
+                            🧘‍♀️
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-lg font-semibold mb-1">Медитация</h3>
+                            <p class="text-sm text-gray-200">Благополучие</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card overflow-hidden group cursor-pointer">
+                    <div class="relative overflow-hidden">
+                        <img src="https://picsum.photos/600/400?random=6" 
+                             alt="Лесная тропа" 
+                             class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-110"
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="w-full h-64 bg-gradient-to-br from-green-500 to-emerald-700 flex items-center justify-center text-white text-6xl transition-transform duration-500 group-hover:scale-110" style="display: none;">
+                            🌲
+                        </div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                        <div class="absolute bottom-4 left-4 right-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="text-lg font-semibold mb-1">Лесная Тропа</h3>
+                            <p class="text-sm text-gray-200">Природа</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-green-50 to-blue-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">Свяжитесь с Нами</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+                    Есть вопросы о вашем пути к здоровью? Мы здесь, чтобы помочь! 
+                    Обратитесь к нам, и давайте начнем ваше преобразование вместе.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div class="card p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Отправьте нам Сообщение</h3>
+                    <form class="space-y-6" onsubmit="handleFormSubmit(event)">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Полное Имя *</label>
+                            <input type="text" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-green focus:border-transparent transition-all duration-300" placeholder="Ваше полное имя">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Адрес Электронной Почты *</label>
+                            <input type="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-green focus:border-transparent transition-all duration-300" placeholder="ваш.email@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Телефон</label>
+                            <input type="tel" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-green focus:border-transparent transition-all duration-300" placeholder="+7 (999) 123-45-67">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Сообщение *</label>
+                            <textarea name="message" rows="5" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-health-green focus:border-transparent transition-all duration-300 resize-none" placeholder="Расскажите нам о ваших целях в области здоровья и как мы можем помочь..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full">Отправить Сообщение</button>
+                    </form>
+                </div>
+
+                <div class="space-y-10">
+                    <div class="flex items-start space-x-4 p-6 bg-white rounded-xl shadow-lg">
+                        <div class="text-3xl">📧</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-gray-800 mb-1">Напишите нам</h4>
+                            <p class="text-health-green font-medium mb-1">info@zdorovie-zhizn.ru</p>
+                            <p class="text-gray-600 text-sm">Ответим в течение 24 часов</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4 p-6 bg-white rounded-xl shadow-lg">
+                        <div class="text-3xl">📱</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-gray-800 mb-1">Позвоните нам</h4>
+                            <p class="text-health-green font-medium mb-1">+7 (495) 123-45-67</p>
+                            <p class="text-gray-600 text-sm">Пн-Пт с 9:00 до 20:00, Сб-Вс с 10:00 до 18:00</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-4 p-6 bg-white rounded-xl shadow-lg">
+                        <div class="text-3xl">📍</div>
+                        <div>
+                            <h4 class="text-lg font-semibold text-gray-800 mb-1">Посетите нас</h4>
+                            <p class="text-health-green font-medium mb-1">ул. Тверская, 15, Москва</p>
+                            <p class="text-gray-600 text-sm">Метро "Тверская", 5 минут пешком</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="container-max">
+            <div class="py-20 px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                    <div class="lg:col-span-2">
+                        <div class="flex items-center space-x-2 mb-4">
+                            <div class="w-8 h-8 bg-health-green rounded-full flex items-center justify-center">
+                                <span class="text-white font-bold text-lg">H</span>
+                            </div>
+                            <span class="text-xl font-bold">ЗдоровьеЖизнь</span>
+                        </div>
+                        <p class="text-gray-400 mb-6 leading-relaxed">
+                            Ваш надежный спутник на пути к более здоровой и счастливой жизни. 
+                            Мы предоставляем экспертное руководство, практические советы и поддерживающее сообщество 
+                            для достижения ваших целей в области здоровья.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4 text-health-green">Компания</h3>
+                        <ul class="space-y-3">
+                            <li><a href="#about" class="text-gray-400 hover:text-white transition-colors duration-300">О нас</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Наша команда</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Карьера</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Пресса</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4 text-health-green">Ресурсы</h3>
+                        <ul class="space-y-3">
+                            <li><a href="#tips" class="text-gray-400 hover:text-white transition-colors duration-300">Советы по здоровью</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Блог</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Часто задаваемые вопросы</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Центр помощи</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 py-8 px-4 sm:px-6 lg:px-8">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h3 class="text-2xl font-bold mb-2 text-white">Оставайтесь Здоровыми и Информированными</h3>
+                    <p class="text-gray-400 mb-6">
+                        Подпишитесь на нашу рассылку для получения еженедельных советов по здоровью, рекомендаций по питанию и инсайтов о благополучии.
+                    </p>
+                    <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto" onsubmit="handleNewsletterSubmit(event)">
+                        <input
+                            type="email"
+                            name="newsletter-email"
+                            required
+                            placeholder="Введите ваш email"
+                            class="flex-1 px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-white/50"
+                        />
+                        <button
+                            type="submit"
+                            class="bg-white text-health-green hover:bg-gray-100 font-semibold py-3 px-8 rounded-lg transition-all duration-300 shadow-lg hover:shadow-xl"
+                        >
+                            Подписаться
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 py-6 px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                    <p class="text-gray-400 text-sm">© 2024 ЗдоровьеЖизнь. Все права защищены.</p>
+                    <div class="flex space-x-6 text-sm">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Политика конфиденциальности</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Условия использования</a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300">Политика файлов cookie</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add some basic animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.card, section').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Form submission handler
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const data = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                message: formData.get('message')
+            };
+
+            // Simulate form submission
+            const submitButton = event.target.querySelector('button[type="submit"]');
+            const originalText = submitButton.textContent;
+            
+            submitButton.textContent = 'Отправляем...';
+            submitButton.disabled = true;
+
+            setTimeout(() => {
+                alert('Спасибо за ваше сообщение! Мы свяжемся с вами в течение 24 часов.');
+                event.target.reset();
+                submitButton.textContent = originalText;
+                submitButton.disabled = false;
+            }, 2000);
+        }
+
+        // Newsletter subscription
+        function handleNewsletterSubmit(event) {
+            event.preventDefault();
+            const email = event.target.querySelector('input[type="email"]').value;
+            
+            if (email) {
+                alert('Спасибо за подписку! Теперь вы будете получать наши еженедельные советы по здоровью.');
+                event.target.reset();
+            }
+        }
+
+        // Add newsletter form handler
+        document.addEventListener('DOMContentLoaded', function() {
+            const newsletterForm = document.querySelector('form[action*="newsletter"]');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', handleNewsletterSubmit);
+            }
+        });
+    </script>
+</body>
+</html>
